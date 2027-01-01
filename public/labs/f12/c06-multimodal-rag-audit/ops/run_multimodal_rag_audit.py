@@ -8,7 +8,6 @@ import json
 import math
 import re
 import unicodedata
-from html import escape
 from pathlib import Path
 
 
